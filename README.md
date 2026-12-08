@@ -12,8 +12,8 @@
 
 | | |
 | :--- | :--- |
-| **[TerjePedersen.dk](https://mikkelmanniche.dk/en/cases/terjepedersen)** | Personal site built from scratch. Four pages, and no cookie banner, because the site doesn't pass on visitor data. |
-| **[TPOnlineMedia.com](https://mikkelmanniche.dk/en/cases/tponlinemedia)** | Website in three languages, an admin panel and an automatic website check, where 548 of 550 measurements matched an independent browser measurement. |
+| **[Spillefrihed.dk](https://mikkelmanniche.dk/en/cases/spillefrihed)** | New website for gambling addiction and family treatment in Aalborg. Calm, personal and built so the first contact is easy, with secure forms. |
+| **[InsightWisconsin.org](https://mikkelmanniche.dk/en/cases/insightwisconsin)** | Website for a student inventors’ club at UW–Madison, coded from scratch with its own editor, so the club updates the content without being able to break the design. |
 | **[finance.mikkelmanniche.dk](https://mikkelmanniche.dk/en/cases/finance)** | My own finance app. Pulls transactions from two banks through open banking into my own database. |
 | **[mikkelmanniche.dk](https://mikkelmanniche.dk/en/cases/mikkelmanniche)** | Hand-written from scratch in Danish, English and German. Your browser contacts no third party until you've said yes. |
 
