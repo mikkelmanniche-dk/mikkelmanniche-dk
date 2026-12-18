@@ -1,33 +1,19 @@
-<a href="https://mikkelmanniche.dk/en/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Mikkel Manniche. Websites, apps and tools, built to be used. Fast, bespoke websites, web apps and digital tools for businesses and founders. Fixed prices from €200, no monthly lock-in. mikkelmanniche.dk" width="100%">
-  </picture>
-</a>
+# Mikkel Manniche
 
-<a href="https://mikkelmanniche.dk/en/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-quote-dark.svg"><img src="assets/button-quote-light.svg" alt="Get a free quote" height="42"></picture></a>&nbsp;
-<a href="https://cal.com/manniche/snak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-call-dark.svg"><img src="assets/button-call-light.svg" alt="Book 30 min call" height="42"></picture></a>
+Full-stack developer in Munich. I build products in TypeScript, from the interface to the backend and operations, and tools that AI agents use (MCP, Claude Code, n8n).
 
-## Recent work
+**Open to full-time developer roles in Munich from January 2027.** [LinkedIn](https://linkedin.com/in/mikkelmanniche) · [Cases](https://mikkelmanniche.dk/en/cases)
 
-| | |
-| :--- | :--- |
-| **[Spillefrihed.dk](https://mikkelmanniche.dk/en/cases/spillefrihed)** | New website for gambling addiction and family treatment in Aalborg. Calm, personal and built so the first contact is easy, with secure forms. |
-| **[InsightWisconsin.org](https://mikkelmanniche.dk/en/cases/insightwisconsin)** | Website for a student inventors’ club at UW–Madison, coded from scratch with its own editor, so the club updates the content without being able to break the design. |
-| **[finance.mikkelmanniche.dk](https://mikkelmanniche.dk/en/cases/finance)** | My own finance app. Pulls transactions from two banks through open banking into my own database. |
-| **[mikkelmanniche.dk](https://mikkelmanniche.dk/en/cases/mikkelmanniche)** | Hand-written from scratch in Danish, English and German. Your browser contacts no third party until you've said yes. |
+## Building
+
+**[Plumoda](https://plumoda.com)**: my own email marketing platform for small businesses (private beta with a waitlist): campaigns, automated flows, Shopify and WooCommerce sync, an AI assistant, a support chat where AI answers first and a person can take over, and an MCP server. Email goes through Amazon SES with a tenant per customer.
 
 ## Open source
 
-**[dk-regnskab-mcp](https://github.com/mikkelmanniche-dk/dk-regnskab-mcp)** gives Claude the published annual reports of Danish companies, read straight from the XBRL filings. Danish GAAP and IFRS, no API key.
+- **[dk-regnskab-mcp](https://github.com/mikkelmanniche-dk/dk-regnskab-mcp)**: gives AI assistants the annual reports Danish companies publish. On npm, 18 tests, CI on Node 22 and 24.
+- **[n8n-company-brain](https://github.com/mikkelmanniche-dk/n8n-company-brain)**: five n8n workflows for company knowledge that people and AI agents can trust, with a test set in n8n Evaluations.
+- **[GAIA agent](https://huggingface.co/spaces/mannichee/gaia-agent)**: Python on the Anthropic SDK, 20/20 on the GAIA subset of the Hugging Face Agents Course.
 
-More small tools at **[manniche labs](https://github.com/manniche-labs)**: receipt parsing for DE/DK VAT, Apache security hardening for SPAs, a Next.js starter.
+## Stack
 
-<br>
-
-<a href="https://mikkelmanniche.dk/en/contact">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/band-dark.svg">
-    <img src="assets/band-light.svg" alt="Have a project? Get a quick quote. kontakt@mikkelmanniche.dk" width="100%">
-  </picture>
-</a>
+TypeScript, React, Next.js, Node.js, Hono · PostgreSQL (Neon, Supabase), Cloudflare (Workers, D1, Durable Objects, R2) · AWS (SES, SNS, IAM), Docker · Playwright, Vitest · Python · n8n, Claude Code, MCP
